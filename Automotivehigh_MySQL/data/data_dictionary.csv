@@ -1,0 +1,27 @@
+table_name,column_name,description,valid_values_or_notes
+customers,customer_id,Unique customer key,Synthetic customer identifier
+customers,customer_type,Customer segment,"Individual, Fleet or Corporate"
+customers,region,Operating region,"North, South, East, West or Central"
+customers,city,City,Synthetic city within assigned region
+vehicles,vehicle_id,Unique vehicle key,Synthetic vehicle identifier
+vehicles,customer_id,Vehicle owner,Foreign key to customers
+vehicles,make,Vehicle brand,One of eight multi-brand makes
+vehicles,model,Vehicle model,Synthetic make-model pairing
+vehicles,model_year,Vehicle model year,2014-2025
+enquiries,enquiry_id,Unique enquiry/lead key,One record per lead in demo data
+enquiries,customer_id,Enquiring customer,Foreign key to customers
+enquiries,vehicle_id,Vehicle of interest,Foreign key to vehicles
+enquiries,enquiry_at,Enquiry timestamp,2026-01-01 to 2026-11-30
+enquiries,lead_channel,Lead source,"Website, Phone, Walk-in, Referral, Social Media"
+enquiries,service_category,Service requested,Six service categories
+funnel_events,event_id,Unique event key,Event log row identifier
+funnel_events,enquiry_id,Related enquiry,Foreign key to enquiries
+funnel_events,event_type,Journey event,"Enquiry, appointment, check-in, inspection, quote, purchase or follow-up"
+funnel_events,event_ts,Event timestamp,Timestamp used for chronological funnel order
+funnel_events,event_note,Event description,Synthetic event note
+service_orders,order_id,Unique order key,Created for paid purchases
+service_orders,enquiry_id,Related enquiry,One paid order per enquiry in demo data
+service_orders,order_date,Paid order timestamp,Matches purchase stage timestamp
+service_orders,service_type,Purchased service,Service category
+service_orders,amount_inr,Order value,Synthetic amount in INR
+service_orders,payment_status,Payment state,"Paid, pending or refunded; generated sample rows are paid"

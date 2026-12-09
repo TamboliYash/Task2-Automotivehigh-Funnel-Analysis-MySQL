@@ -1,0 +1,9 @@
+segment_dimension,segment,enquiries,appointments,checkins,inspections,quotes,purchases,enquiry_to_appointment_pct,appointment_to_checkin_pct,inspection_to_quote_pct,quote_to_purchase_pct,enquiry_to_purchase_pct,revenue_inr,average_order_value_inr,avg_days_enquiry_to_purchase,conversion_rank
+"Customer Type",Fleet,1802,1440,1228,1140,1042,662,79.91,85.28,91.40,63.53,36.74,3730669.79,5635.45,10.38,1
+"Customer Type",Corporate,886,673,552,515,461,269,75.96,82.02,89.51,58.35,30.36,1895244.77,7045.52,10.77,2
+"Customer Type",Individual,7312,4720,3790,3530,3114,1616,64.55,80.30,88.22,51.89,22.10,10171898.42,6294.49,10.41,3
+Region,South,2178,1569,1303,1236,1085,629,72.04,83.05,87.78,57.97,28.88,4018665.95,6388.98,10.52,1
+Region,West,2536,1779,1466,1368,1224,691,70.15,82.41,89.47,56.45,27.25,4254931.31,6157.64,10.40,2
+Region,Central,1679,1146,945,893,812,439,68.25,82.46,90.93,54.06,26.15,2687810.80,6122.58,10.39,3
+Region,North,2004,1341,1079,988,876,463,66.92,80.46,88.66,52.85,23.10,2897645.32,6258.41,10.52,4
+Region,East,1603,998,777,700,620,325,62.26,77.86,88.57,52.42,20.27,1938759.60,5965.41,10.32,5

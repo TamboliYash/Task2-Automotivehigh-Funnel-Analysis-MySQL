@@ -1,0 +1,91 @@
+region,customer_type,stage_order,stage_name,reached_count,previous_stage_count,drop_off_count,stage_conversion_pct,overall_conversion_pct
+Central,Corporate,1,Enquiry,150,0,0,100.0,100.00
+Central,Corporate,2,"Appointment booked",123,150,27,82.00,82.00
+Central,Corporate,3,"Vehicle checked in",101,123,22,82.11,67.33
+Central,Corporate,4,"Inspection completed",94,101,7,93.07,62.67
+Central,Corporate,5,"Quotation shared",87,94,7,92.55,58.00
+Central,Corporate,6,"Paid purchase",51,87,36,58.62,34.00
+Central,Fleet,1,Enquiry,294,0,0,100.0,100.00
+Central,Fleet,2,"Appointment booked",239,294,55,81.29,81.29
+Central,Fleet,3,"Vehicle checked in",201,239,38,84.10,68.37
+Central,Fleet,4,"Inspection completed",192,201,9,95.52,65.31
+Central,Fleet,5,"Quotation shared",174,192,18,90.63,59.18
+Central,Fleet,6,"Paid purchase",105,174,69,60.34,35.71
+Central,Individual,1,Enquiry,1235,0,0,100.0,100.00
+Central,Individual,2,"Appointment booked",784,1235,451,63.48,63.48
+Central,Individual,3,"Vehicle checked in",643,784,141,82.02,52.06
+Central,Individual,4,"Inspection completed",607,643,36,94.40,49.15
+Central,Individual,5,"Quotation shared",551,607,56,90.77,44.62
+Central,Individual,6,"Paid purchase",283,551,268,51.36,22.91
+East,Corporate,1,Enquiry,158,0,0,100.0,100.00
+East,Corporate,2,"Appointment booked",109,158,49,68.99,68.99
+East,Corporate,3,"Vehicle checked in",90,109,19,82.57,56.96
+East,Corporate,4,"Inspection completed",83,90,7,92.22,52.53
+East,Corporate,5,"Quotation shared",72,83,11,86.75,45.57
+East,Corporate,6,"Paid purchase",43,72,29,59.72,27.22
+East,Fleet,1,Enquiry,292,0,0,100.0,100.00
+East,Fleet,2,"Appointment booked",206,292,86,70.55,70.55
+East,Fleet,3,"Vehicle checked in",164,206,42,79.61,56.16
+East,Fleet,4,"Inspection completed",144,164,20,87.80,49.32
+East,Fleet,5,"Quotation shared",129,144,15,89.58,44.18
+East,Fleet,6,"Paid purchase",73,129,56,56.59,25.00
+East,Individual,1,Enquiry,1153,0,0,100.0,100.00
+East,Individual,2,"Appointment booked",683,1153,470,59.24,59.24
+East,Individual,3,"Vehicle checked in",523,683,160,76.57,45.36
+East,Individual,4,"Inspection completed",473,523,50,90.44,41.02
+East,Individual,5,"Quotation shared",419,473,54,88.58,36.34
+East,Individual,6,"Paid purchase",209,419,210,49.88,18.13
+North,Corporate,1,Enquiry,181,0,0,100.0,100.00
+North,Corporate,2,"Appointment booked",130,181,51,71.82,71.82
+North,Corporate,3,"Vehicle checked in",110,130,20,84.62,60.77
+North,Corporate,4,"Inspection completed",102,110,8,92.73,56.35
+North,Corporate,5,"Quotation shared",88,102,14,86.27,48.62
+North,Corporate,6,"Paid purchase",47,88,41,53.41,25.97
+North,Fleet,1,Enquiry,377,0,0,100.0,100.00
+North,Fleet,2,"Appointment booked",291,377,86,77.19,77.19
+North,Fleet,3,"Vehicle checked in",245,291,46,84.19,64.99
+North,Fleet,4,"Inspection completed",226,245,19,92.24,59.95
+North,Fleet,5,"Quotation shared",211,226,15,93.36,55.97
+North,Fleet,6,"Paid purchase",137,211,74,64.93,36.34
+North,Individual,1,Enquiry,1446,0,0,100.0,100.00
+North,Individual,2,"Appointment booked",920,1446,526,63.62,63.62
+North,Individual,3,"Vehicle checked in",724,920,196,78.70,50.07
+North,Individual,4,"Inspection completed",660,724,64,91.16,45.64
+North,Individual,5,"Quotation shared",577,660,83,87.42,39.90
+North,Individual,6,"Paid purchase",279,577,298,48.35,19.29
+South,Corporate,1,Enquiry,171,0,0,100.0,100.00
+South,Corporate,2,"Appointment booked",132,171,39,77.19,77.19
+South,Corporate,3,"Vehicle checked in",105,132,27,79.55,61.40
+South,Corporate,4,"Inspection completed",101,105,4,96.19,59.06
+South,Corporate,5,"Quotation shared",91,101,10,90.10,53.22
+South,Corporate,6,"Paid purchase",58,91,33,63.74,33.92
+South,Fleet,1,Enquiry,370,0,0,100.0,100.00
+South,Fleet,2,"Appointment booked",316,370,54,85.41,85.41
+South,Fleet,3,"Vehicle checked in",277,316,39,87.66,74.86
+South,Fleet,4,"Inspection completed",261,277,16,94.22,70.54
+South,Fleet,5,"Quotation shared",233,261,28,89.27,62.97
+South,Fleet,6,"Paid purchase",155,233,78,66.52,41.89
+South,Individual,1,Enquiry,1637,0,0,100.0,100.00
+South,Individual,2,"Appointment booked",1121,1637,516,68.48,68.48
+South,Individual,3,"Vehicle checked in",921,1121,200,82.16,56.26
+South,Individual,4,"Inspection completed",874,921,47,94.90,53.39
+South,Individual,5,"Quotation shared",761,874,113,87.07,46.49
+South,Individual,6,"Paid purchase",416,761,345,54.66,25.41
+West,Corporate,1,Enquiry,226,0,0,100.0,100.00
+West,Corporate,2,"Appointment booked",179,226,47,79.20,79.20
+West,Corporate,3,"Vehicle checked in",146,179,33,81.56,64.60
+West,Corporate,4,"Inspection completed",135,146,11,92.47,59.73
+West,Corporate,5,"Quotation shared",123,135,12,91.11,54.42
+West,Corporate,6,"Paid purchase",70,123,53,56.91,30.97
+West,Fleet,1,Enquiry,469,0,0,100.0,100.00
+West,Fleet,2,"Appointment booked",388,469,81,82.73,82.73
+West,Fleet,3,"Vehicle checked in",341,388,47,87.89,72.71
+West,Fleet,4,"Inspection completed",317,341,24,92.96,67.59
+West,Fleet,5,"Quotation shared",295,317,22,93.06,62.90
+West,Fleet,6,"Paid purchase",192,295,103,65.08,40.94
+West,Individual,1,Enquiry,1841,0,0,100.0,100.00
+West,Individual,2,"Appointment booked",1212,1841,629,65.83,65.83
+West,Individual,3,"Vehicle checked in",979,1212,233,80.78,53.18
+West,Individual,4,"Inspection completed",916,979,63,93.56,49.76
+West,Individual,5,"Quotation shared",806,916,110,87.99,43.78
+West,Individual,6,"Paid purchase",429,806,377,53.23,23.30

@@ -1,0 +1,6 @@
+check_name,issue_count
+enquiries_missing_enquiry_event,0
+orders_without_paid_purchase_event,0
+purchase_events_without_order,0
+duplicate_customer_ids,0
+duplicate_enquiry_ids,0
