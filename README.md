@@ -64,6 +64,6 @@ The dataset used in this project is synthetic and intended for learning and demo
 - Business recommendations
 
 ## Author
-**Yash Patel**
+**Yash Tamboli**
 
 B.Tech – Computer Science and Engineering
